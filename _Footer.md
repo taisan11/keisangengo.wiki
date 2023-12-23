@@ -1,0 +1,1 @@
+Bug → [issues](https://github.com/taisan11/keisangengo/issues)
